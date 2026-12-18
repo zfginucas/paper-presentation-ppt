@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bio_alphaflow",
+    "short_name": "AlphaFlow",
+    "title": "AlphaFold Meets Flow Matching for Generating Protein Ensembles",
+    "domain": "Computational Biology / AI for Science",
+    "venue": "ICML 2024",
+    "arxiv_id": "2402.04845",
+    "pdf_url": "https://arxiv.org/pdf/2402.04845.pdf",
+    "filename": "bio_alphaflow_2402.04845.pdf"
+  },
+  {
+    "id": "ml_mamba",
+    "short_name": "Mamba",
+    "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+    "domain": "Machine Learning / Sequence Modeling",
+    "venue": "COLM 2024",
+    "arxiv_id": "2312.00752",
+    "pdf_url": "https://arxiv.org/pdf/2312.00752.pdf",
+    "filename": "ml_mamba_2312.00752.pdf"
+  },
+  {
+    "id": "cv_vggt",
+    "short_name": "VGGT",
+    "title": "VGGT: Visual Geometry Grounded Transformer",
+    "domain": "Computer Vision / 3D Reconstruction",
+    "venue": "CVPR 2025 (Best Paper)",
+    "arxiv_id": "2503.11651",
+    "pdf_url": "https://arxiv.org/pdf/2503.11651.pdf",
+    "filename": "cv_vggt_2503.11651.pdf"
+  },
+  {
+    "id": "rob_pi0",
+    "short_name": "pi0",
+    "title": "pi0: A Vision-Language-Action Flow Model for General Robot Control",
+    "domain": "Robotics / Embodied AI",
+    "venue": "RSS 2025",
+    "arxiv_id": "2410.24164",
+    "pdf_url": "https://arxiv.org/pdf/2410.24164.pdf",
+    "filename": "rob_pi0_2410.24164.pdf"
+  }
+]

@@ -1,0 +1,19 @@
+# Python & OS
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.tmp
+*.lock
+
+# Downloaded source PDFs (reproducible via benchmark/papers.json URLs)
+benchmark/papers/*.pdf
+
+# Heavy intermediate run artifacts (keep final summaries, scores, curated decks & figures)
+benchmark/runs/**/_work/
+benchmark/runs/**/source.pdf
+benchmark/runs/**/*.pptx
+benchmark/runs/**/*.pdf
+benchmark/runs/**/*.log
+benchmark/runs/**/*.jsonl
+!benchmark/results/**

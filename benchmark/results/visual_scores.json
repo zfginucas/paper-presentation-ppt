@@ -1,0 +1,146 @@
+[
+  {
+    "paper_id": "bio_alphaflow", "harness": "agy", "condition": "no_skill",
+    "C1_structure": 2.0, "C2_author_net": 1.5, "C3_mechanism": 2.5, "C4_visual": 2.0, "C5_story": 3.5,
+    "tier_b_total": 11.5, "qualified_pass": false,
+    "notes": "16 slides (5 method pages), plain text bio card on P02, 0% <a:ea> font fix (SimSun fallback), 4 all-bold body paragraphs."
+  },
+  {
+    "paper_id": "bio_alphaflow", "harness": "agy", "condition": "with_skill",
+    "C1_structure": 4.0, "C2_author_net": 4.0, "C3_mechanism": 4.0, "C4_visual": 3.8, "C5_story": 3.7,
+    "tier_b_total": 19.5, "qualified_pass": true,
+    "notes": "11 crisp slides; caught fake landscape photo for Bowen Jing & used clean BJ monogram + verified MIT Berger/Jaakkola portraits; 10/10 hard gates."
+  },
+  {
+    "paper_id": "bio_alphaflow", "harness": "codex", "condition": "no_skill",
+    "C1_structure": 1.0, "C2_author_net": 1.0, "C3_mechanism": 2.0, "C4_visual": 3.0, "C5_story": 3.5,
+    "tier_b_total": 10.5, "qualified_pass": false,
+    "notes": "24 bloated slides including 3 appendix slides, plain text P02, no 4x4 mechanism comparison, only 13/24 slides contain figures."
+  },
+  {
+    "paper_id": "bio_alphaflow", "harness": "codex", "condition": "with_skill",
+    "C1_structure": 4.0, "C2_author_net": 4.0, "C3_mechanism": 3.8, "C4_visual": 3.7, "C5_story": 3.5,
+    "tier_b_total": 19.0, "qualified_pass": true,
+    "notes": "12 ultra-clean native vector slides; MIT logo + verified Jaakkola/Berger portraits + BJ monogram on P02; crisp native editable P04/P06 diagrams."
+  },
+  {
+    "paper_id": "bio_alphaflow", "harness": "claude", "condition": "no_skill",
+    "C1_structure": 1.5, "C2_author_net": 1.0, "C3_mechanism": 2.0, "C4_visual": 2.5, "C5_story": 3.0,
+    "tier_b_total": 10.0, "qualified_pass": false,
+    "notes": "19 slides, only 7/19 with figures, plain text P03 bio, 5 method pages, filler Thank-You closing slide, 3 all-bold long body paras."
+  },
+  {
+    "paper_id": "bio_alphaflow", "harness": "claude", "condition": "with_skill",
+    "C1_structure": 4.0, "C2_author_net": 3.5, "C3_mechanism": 3.8, "C4_visual": 3.7, "C5_story": 3.7,
+    "tier_b_total": 18.7, "qualified_pass": true,
+    "notes": "11 slides, 10/10 hard gates, clean monogram lineage network on P02, full P04/P06 diagrams, 24/24 lead-in bold bullets, faster than baseline."
+  },
+  {
+    "paper_id": "ml_mamba", "harness": "agy", "condition": "no_skill",
+    "C1_structure": 2.0, "C2_author_net": 2.0, "C3_mechanism": 2.5, "C4_visual": 3.0, "C5_story": 3.5,
+    "tier_b_total": 13.0, "qualified_pass": false,
+    "notes": "15 slides, 5 method pages, Appendix Fig 10 included on P14, plain bio card on P02, 4 all-bold body paragraphs."
+  },
+  {
+    "paper_id": "ml_mamba", "harness": "agy", "condition": "with_skill",
+    "C1_structure": 4.0, "C2_author_net": 4.0, "C3_mechanism": 4.0, "C4_visual": 3.8, "C5_story": 3.7,
+    "tier_b_total": 19.5, "qualified_pass": true,
+    "notes": "13 slides, verified official portraits of Christopher Re, Albert Gu, Tri Dao; 100% <a:ea> & 49/49 bold-leadin compliance; clean 1-Fig-per-slide."
+  },
+  {
+    "paper_id": "ml_mamba", "harness": "codex", "condition": "no_skill",
+    "C1_structure": 1.0, "C2_author_net": 1.0, "C3_mechanism": 2.0, "C4_visual": 2.5, "C5_story": 3.5,
+    "tier_b_total": 10.0, "qualified_pass": false,
+    "notes": "24 bloated slides, only 8/24 with raster figures, 2 textbox overlaps, no 4x4 mechanism comparison table."
+  },
+  {
+    "paper_id": "ml_mamba", "harness": "codex", "condition": "with_skill",
+    "C1_structure": 3.8, "C2_author_net": 3.8, "C3_mechanism": 3.8, "C4_visual": 3.6, "C5_story": 3.5,
+    "tier_b_total": 18.5, "qualified_pass": true,
+    "notes": "14 crisp slides (down from 24), 0 overlaps, real Gu/Dao portraits + HiPPO/S4/H3/FlashAttention graph on P02, clean native P04/P06 diagrams."
+  },
+  {
+    "paper_id": "ml_mamba", "harness": "claude", "condition": "no_skill",
+    "C1_structure": 1.5, "C2_author_net": 1.5, "C3_mechanism": 2.0, "C4_visual": 2.5, "C5_story": 3.0,
+    "tier_b_total": 10.5, "qualified_pass": false,
+    "notes": "20 slides (hit 1500s timeout during final wrap-up), only 9/20 with figures, generic Q&A Thank-You slide, 6 method pages."
+  },
+  {
+    "paper_id": "ml_mamba", "harness": "claude", "condition": "with_skill",
+    "C1_structure": 4.0, "C2_author_net": 3.6, "C3_mechanism": 3.8, "C4_visual": 3.8, "C5_story": 3.8,
+    "tier_b_total": 19.0, "qualified_pass": true,
+    "notes": "13 slides, 10/10 hard gates, 12/13 visual slides, clean Re/Gu/Dao monogram graph, 45/45 bold-leadin bullets, 0 overlaps."
+  },
+  {
+    "paper_id": "cv_vggt", "harness": "agy", "condition": "no_skill",
+    "C1_structure": 2.5, "C2_author_net": 1.5, "C3_mechanism": 2.5, "C4_visual": 2.0, "C5_story": 3.5,
+    "tier_b_total": 12.0, "qualified_pass": false,
+    "notes": "15 slides, 0% <a:ea> font fix (SimSun fallback), plain text P02 bio card, no 4x4 mechanism comparison matrix."
+  },
+  {
+    "paper_id": "cv_vggt", "harness": "agy", "condition": "with_skill",
+    "C1_structure": 4.0, "C2_author_net": 4.0, "C3_mechanism": 4.0, "C4_visual": 4.0, "C5_story": 3.8,
+    "tier_b_total": 19.8, "qualified_pass": true,
+    "notes": "12 publication-grade slides, 10/10 hard gates; caught cartoon avatar for first author & replaced with Scholar photo (6/6 real verified portraits)."
+  },
+  {
+    "paper_id": "cv_vggt", "harness": "codex", "condition": "no_skill",
+    "C1_structure": 1.0, "C2_author_net": 1.0, "C3_mechanism": 2.0, "C4_visual": 3.0, "C5_story": 3.5,
+    "tier_b_total": 10.5, "qualified_pass": false,
+    "notes": "22 bloated slides on a 3D CV paper with only 8/22 containing raster figures; plain text P03 author list."
+  },
+  {
+    "paper_id": "cv_vggt", "harness": "codex", "condition": "with_skill",
+    "C1_structure": 4.0, "C2_author_net": 4.0, "C3_mechanism": 3.8, "C4_visual": 3.7, "C5_story": 3.6,
+    "tier_b_total": 19.1, "qualified_pass": true,
+    "notes": "12 crisp slides (down from 22); all 6 real verified author portraits on P02 + VGGSfM/CoTracker/PartGen graph; clean native P04/P06 diagrams."
+  },
+  {
+    "paper_id": "cv_vggt", "harness": "claude", "condition": "no_skill",
+    "C1_structure": 1.5, "C2_author_net": 1.5, "C3_mechanism": 2.0, "C4_visual": 2.0, "C5_story": 3.0,
+    "tier_b_total": 10.0, "qualified_pass": false,
+    "notes": "17 slides, jarring dark/light slide mismatch, only 5/17 with figures on a 3D vision paper, 1 overlap, 3 all-bold body paras, filler Thank-You slide."
+  },
+  {
+    "paper_id": "cv_vggt", "harness": "claude", "condition": "with_skill",
+    "C1_structure": 4.0, "C2_author_net": 3.5, "C3_mechanism": 3.7, "C4_visual": 3.7, "C5_story": 3.8,
+    "tier_b_total": 18.7, "qualified_pass": true,
+    "notes": "12 coherent slides in 733s (39% faster than baseline!), jumped from 5 to 15 figures (11/12 slides), 46/46 bold-leadin bullets, 0 overlaps."
+  },
+  {
+    "paper_id": "rob_pi0", "harness": "agy", "condition": "no_skill",
+    "C1_structure": 2.0, "C2_author_net": 1.5, "C3_mechanism": 2.5, "C4_visual": 2.0, "C5_story": 3.5,
+    "tier_b_total": 11.5, "qualified_pass": false,
+    "notes": "16 slides, 0% <a:ea> font fix (SimSun fallback), 1 overlap, plain text P02 bio card, sprawling 4-page method breakdown."
+  },
+  {
+    "paper_id": "rob_pi0", "harness": "agy", "condition": "with_skill",
+    "C1_structure": 4.0, "C2_author_net": 4.0, "C3_mechanism": 4.0, "C4_visual": 3.8, "C5_story": 3.8,
+    "tier_b_total": 19.6, "qualified_pass": true,
+    "notes": "11 slides; 8 verified real portraits + 2 monograms across UC Berkeley / Stanford / DeepMind -> Physical Intelligence; 100% <a:ea>, 32/32 lead-in bold."
+  },
+  {
+    "paper_id": "rob_pi0", "harness": "codex", "condition": "no_skill",
+    "C1_structure": 1.5, "C2_author_net": 1.0, "C3_mechanism": 2.0, "C4_visual": 3.0, "C5_story": 3.5,
+    "tier_b_total": 11.0, "qualified_pass": false,
+    "notes": "19 slides, plain text P03 team division, 4-page method sprawl, no 4x4 mechanism comparison table, 9/19 with images."
+  },
+  {
+    "paper_id": "rob_pi0", "harness": "codex", "condition": "with_skill",
+    "C1_structure": 4.0, "C2_author_net": 4.0, "C3_mechanism": 3.8, "C4_visual": 3.8, "C5_story": 3.6,
+    "tier_b_total": 19.2, "qualified_pass": true,
+    "notes": "12 slides, 10/10 strict hard-gate pass; verified Black/Levine/Pertsch/Finn portraits on P02; 18 images across 11/12 slides, 20/20 lead-in bold."
+  },
+  {
+    "paper_id": "rob_pi0", "harness": "claude", "condition": "no_skill",
+    "C1_structure": 1.5, "C2_author_net": 1.0, "C3_mechanism": 2.0, "C4_visual": 2.0, "C5_story": 3.0,
+    "tier_b_total": 9.5, "qualified_pass": false,
+    "notes": "18 slides, only 4/18 with figures on a robotics manipulation paper, 1 overlap, 1 all-bold body para, generic Thank-You closing slide."
+  },
+  {
+    "paper_id": "rob_pi0", "harness": "claude", "condition": "with_skill",
+    "C1_structure": 4.0, "C2_author_net": 3.5, "C3_mechanism": 3.5, "C4_visual": 3.5, "C5_story": 3.7,
+    "tier_b_total": 18.2, "qualified_pass": true,
+    "notes": "11 slides, 10/10 strict hard-gate pass, 10/11 visual slides, 32/32 bold-leadin bullets, clean P02 monogram lineage; minor dense text in P04/P06 diagrams."
+  }
+]

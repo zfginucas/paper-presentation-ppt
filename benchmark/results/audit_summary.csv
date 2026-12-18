@@ -1,0 +1,25 @@
+﻿paper_id,paper_short,domain,venue,harness,model,condition,status,elapsed_sec,pptx_slides,pdf_pages,slide_count_synced,slide_count_in_range,aspect_16_9,clean_delivery_dir,cjk_ea_font_ratio,forbidden_label_hits,supplemental_fig_hits,long_titles_count,all_bold_long_body_paras,bullet_colon_paras,bullet_leadin_ratio,total_images,slides_with_images,img_slide_ratio,text_box_overlaps,hard_gate_score,hard_gate_max,hard_pass,pptx_size_kb,pdf_size_kb
+bio_alphaflow,AlphaFlow,Computational Biology / AI for Science,ICML 2024,agy,Antigravity (default),no_skill,ok,1408.0,16,16,True,False,True,True,0.0,0,0,0,4,16,0.938,19,11,0.688,0,7,10,False,5243.0,2910.5
+bio_alphaflow,AlphaFlow,Computational Biology / AI for Science,ICML 2024,agy,Antigravity (default),with_skill,ok,1608.0,11,11,True,True,True,True,1.0,0,0,0,0,41,1.0,11,9,0.818,0,10,10,True,4620.1,2797.9
+bio_alphaflow,AlphaFlow,Computational Biology / AI for Science,ICML 2024,codex,gpt-6.3-astra (max),no_skill,ok,1236.3,24,24,True,False,True,True,1.0,0,0,0,0,0,,23,13,0.542,0,8,10,False,5469.2,2357.8
+bio_alphaflow,AlphaFlow,Computational Biology / AI for Science,ICML 2024,codex,gpt-6.3-astra (max),with_skill,ok,1104.9,12,12,True,True,True,True,1.0,0,0,0,0,0,,7,6,0.5,0,9,10,False,2944.9,1581.7
+bio_alphaflow,AlphaFlow,Computational Biology / AI for Science,ICML 2024,claude,deepseek-flash[1m] (max),no_skill,ok,1156.8,19,19,True,False,True,True,1.0,0,0,0,3,0,,8,7,0.368,0,8,10,False,3242.0,1715.4
+bio_alphaflow,AlphaFlow,Computational Biology / AI for Science,ICML 2024,claude,deepseek-flash[1m] (max),with_skill,ok,1062.1,11,11,True,True,True,True,1.0,0,0,0,0,24,1.0,11,9,0.818,0,10,10,True,4562.7,2461.5
+ml_mamba,Mamba,Machine Learning / Sequence Modeling,COLM 2024,agy,Antigravity (default),no_skill,ok,1369.0,15,15,True,False,True,True,1.0,0,0,0,4,0,,16,13,0.867,0,8,10,False,2051.0,2305.0
+ml_mamba,Mamba,Machine Learning / Sequence Modeling,COLM 2024,agy,Antigravity (default),with_skill,ok,1547.0,13,13,True,True,True,True,1.0,0,0,0,1,49,1.0,18,12,0.923,0,9,10,False,3630.9,3102.3
+ml_mamba,Mamba,Machine Learning / Sequence Modeling,COLM 2024,codex,gpt-6.3-astra (max),no_skill,ok,1064.8,24,24,True,False,True,True,1.0,0,0,0,0,0,,8,8,0.333,2,8,10,False,903.0,1582.9
+ml_mamba,Mamba,Machine Learning / Sequence Modeling,COLM 2024,codex,gpt-6.3-astra (max),with_skill,ok,1252.1,14,14,True,True,True,True,1.0,0,0,0,0,0,,12,9,0.643,0,9,10,False,1652.3,1890.1
+ml_mamba,Mamba,Machine Learning / Sequence Modeling,COLM 2024,claude,deepseek-flash[1m] (max),no_skill,timeout,1500.1,20,20,True,False,True,True,1.0,0,0,0,1,8,0.75,19,9,0.45,0,8,10,False,732.8,1624.6
+ml_mamba,Mamba,Machine Learning / Sequence Modeling,COLM 2024,claude,deepseek-flash[1m] (max),with_skill,ok,1652.9,13,13,True,True,True,True,1.0,0,0,0,0,45,1.0,13,12,0.923,0,10,10,True,2652.5,2468.2
+cv_vggt,VGGT,Computer Vision / 3D Reconstruction,CVPR 2025 (Best Paper),agy,Antigravity (default),no_skill,ok,1334.0,15,15,True,False,True,True,0.0,0,0,0,0,1,0.0,14,11,0.733,0,7,10,False,14777.7,3261.2
+cv_vggt,VGGT,Computer Vision / 3D Reconstruction,CVPR 2025 (Best Paper),agy,Antigravity (default),with_skill,ok,1895.0,12,12,True,True,True,True,1.0,0,0,0,0,41,1.0,12,11,0.917,0,10,10,True,12144.4,3700.6
+cv_vggt,VGGT,Computer Vision / 3D Reconstruction,CVPR 2025 (Best Paper),codex,gpt-6.3-astra (max),no_skill,ok,1074.0,22,22,True,False,True,True,1.0,0,0,0,0,0,,27,8,0.364,0,8,10,False,13521.8,2686.3
+cv_vggt,VGGT,Computer Vision / 3D Reconstruction,CVPR 2025 (Best Paper),codex,gpt-6.3-astra (max),with_skill,ok,1197.8,12,12,True,True,True,True,1.0,0,0,0,0,0,,8,7,0.583,0,9,10,False,13225.2,2237.9
+cv_vggt,VGGT,Computer Vision / 3D Reconstruction,CVPR 2025 (Best Paper),claude,deepseek-flash[1m] (max),no_skill,ok,1196.1,17,17,True,False,True,True,1.0,0,0,0,3,0,,5,5,0.294,1,8,10,False,6778.7,2368.1
+cv_vggt,VGGT,Computer Vision / 3D Reconstruction,CVPR 2025 (Best Paper),claude,deepseek-flash[1m] (max),with_skill,ok,733.1,12,12,True,True,True,True,1.0,0,0,0,2,46,1.0,15,11,0.917,0,9,10,False,10185.5,2549.4
+rob_pi0,pi0,Robotics / Embodied AI,RSS 2025,agy,Antigravity (default),no_skill,ok,1351.0,16,16,True,False,True,True,0.0,0,0,0,1,0,,19,12,0.75,1,7,10,False,10136.1,3319.2
+rob_pi0,pi0,Robotics / Embodied AI,RSS 2025,agy,Antigravity (default),with_skill,ok,1602.0,11,11,True,True,True,True,1.0,0,0,0,1,32,1.0,18,10,0.909,0,9,10,False,9261.5,3633.3
+rob_pi0,pi0,Robotics / Embodied AI,RSS 2025,codex,gpt-6.3-astra (max),no_skill,ok,1090.2,19,19,True,False,True,True,1.0,0,0,0,0,0,,18,9,0.474,0,8,10,False,13618.2,2157.2
+rob_pi0,pi0,Robotics / Embodied AI,RSS 2025,codex,gpt-6.3-astra (max),with_skill,ok,1239.7,12,12,True,True,True,True,1.0,0,0,0,0,20,1.0,18,11,0.917,0,10,10,True,6583.5,2881.0
+rob_pi0,pi0,Robotics / Embodied AI,RSS 2025,claude,deepseek-flash[1m] (max),no_skill,ok,1040.0,18,18,True,False,True,True,1.0,0,0,0,1,21,0.714,4,4,0.222,1,8,10,False,3433.8,1654.7
+rob_pi0,pi0,Robotics / Embodied AI,RSS 2025,claude,deepseek-flash[1m] (max),with_skill,ok,957.0,11,11,True,True,True,True,1.0,0,0,0,0,32,1.0,11,10,0.909,0,10,10,True,4679.8,2805.0

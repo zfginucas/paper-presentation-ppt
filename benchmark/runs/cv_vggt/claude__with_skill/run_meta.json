@@ -1,0 +1,13 @@
+{
+  "paper_id": "cv_vggt",
+  "paper_title": "VGGT: Visual Geometry Grounded Transformer",
+  "domain": "Computer Vision / 3D Reconstruction",
+  "venue": "CVPR 2025 (Best Paper)",
+  "harness": "claude",
+  "model": "deepseek-flash[1m] (max)",
+  "condition": "with_skill",
+  "status": "ok",
+  "returncode": 0,
+  "elapsed_sec": 733.1,
+  "timestamp": "2026-12-18T19:07:50"
+}

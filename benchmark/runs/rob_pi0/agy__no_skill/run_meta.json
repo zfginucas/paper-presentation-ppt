@@ -1,0 +1,13 @@
+{
+  "paper_id": "rob_pi0",
+  "paper_title": "pi0: A Vision-Language-Action Flow Model for General Robot Control",
+  "domain": "Robotics / Embodied AI",
+  "venue": "RSS 2025",
+  "harness": "agy",
+  "model": "Antigravity (default)",
+  "condition": "no_skill",
+  "status": "ok",
+  "returncode": 0,
+  "elapsed_sec": 1351.0,
+  "timestamp": "2026-12-18T18:40:08"
+}

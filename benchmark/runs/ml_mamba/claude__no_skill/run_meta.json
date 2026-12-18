@@ -1,0 +1,13 @@
+{
+  "paper_id": "ml_mamba",
+  "paper_title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+  "domain": "Machine Learning / Sequence Modeling",
+  "venue": "COLM 2024",
+  "harness": "claude",
+  "model": "deepseek-flash[1m] (max)",
+  "condition": "no_skill",
+  "status": "timeout",
+  "returncode": -1,
+  "elapsed_sec": 1500.1,
+  "timestamp": "2026-12-18T18:18:17"
+}

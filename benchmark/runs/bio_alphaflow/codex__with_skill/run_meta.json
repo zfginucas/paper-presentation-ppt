@@ -1,0 +1,13 @@
+{
+  "paper_id": "bio_alphaflow",
+  "paper_title": "AlphaFold Meets Flow Matching for Generating Protein Ensembles",
+  "domain": "Computational Biology / AI for Science",
+  "venue": "ICML 2024",
+  "harness": "codex",
+  "model": "gpt-6.3-astra (max)",
+  "condition": "with_skill",
+  "status": "ok",
+  "returncode": 0,
+  "elapsed_sec": 1104.9,
+  "timestamp": "2026-12-18T18:55:39"
+}
