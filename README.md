@@ -61,14 +61,14 @@
 
 ---
 
-## 测试论文列表与 12 份带 Skill 成片 PDF 在线预览
+## 测试论文列表与全部 24 份成片 PDF 在线预览（无 Skill vs 带 Skill）
 
-| 编号 | 论文标题 | 学科领域 | 发表会议 | arXiv | 生成的 `+Skill` 完整 PDF（点击直接预览） |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| `bio_alphaflow` | *AlphaFold Meets Flow Matching for Generating Protein Ensembles* | 计算生物 / 蛋白质科学 | ICML 2024 | [2402.04845](https://arxiv.org/abs/2402.04845) | [AGY](benchmark/results/decks/bio_alphaflow__agy__with_skill.pdf) · [Codex](benchmark/results/decks/bio_alphaflow__codex__with_skill.pdf) · [Claude](benchmark/results/decks/bio_alphaflow__claude__with_skill.pdf) |
-| `ml_mamba` | *Mamba: Linear-Time Sequence Modeling with Selective State Spaces* | 机器学习 / 序列建模 | COLM 2024 | [2312.00752](https://arxiv.org/abs/2312.00752) | [AGY](benchmark/results/decks/ml_mamba__agy__with_skill.pdf) · [Codex](benchmark/results/decks/ml_mamba__codex__with_skill.pdf) · [Claude](benchmark/results/decks/ml_mamba__claude__with_skill.pdf) |
-| `cv_vggt` | *VGGT: Visual Geometry Grounded Transformer* | 三维计算机视觉 | CVPR 2025 Best Paper | [2503.11651](https://arxiv.org/abs/2503.11651) | [AGY](benchmark/results/decks/cv_vggt__agy__with_skill.pdf) · [Codex](benchmark/results/decks/cv_vggt__codex__with_skill.pdf) · [Claude](benchmark/results/decks/cv_vggt__claude__with_skill.pdf) |
-| `rob_pi0` | *$\pi_0$: A Vision-Language-Action Flow Model for General Robot Control* | 具身智能 / 机器人控制 | RSS 2025 | [2410.24164](https://arxiv.org/abs/2410.24164) | [AGY](benchmark/results/decks/rob_pi0__agy__with_skill.pdf) · [Codex](benchmark/results/decks/rob_pi0__codex__with_skill.pdf) · [Claude](benchmark/results/decks/rob_pi0__claude__with_skill.pdf) |
+| 编号 | 论文标题 | 学科领域 | 发表会议 | arXiv | `+Skill` 完整 PDF | `无 Skill` 基线 PDF |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `bio_alphaflow` | *AlphaFold Meets Flow Matching for Generating Protein Ensembles* | 计算生物 / 蛋白质科学 | ICML 2024 | [2402.04845](https://arxiv.org/abs/2402.04845) | [AGY](benchmark/results/decks/bio_alphaflow__agy__with_skill.pdf) · [Codex](benchmark/results/decks/bio_alphaflow__codex__with_skill.pdf) · [Claude](benchmark/results/decks/bio_alphaflow__claude__with_skill.pdf) | [AGY](benchmark/results/decks/bio_alphaflow__agy__no_skill.pdf) · [Codex](benchmark/results/decks/bio_alphaflow__codex__no_skill.pdf) · [Claude](benchmark/results/decks/bio_alphaflow__claude__no_skill.pdf) |
+| `ml_mamba` | *Mamba: Linear-Time Sequence Modeling with Selective State Spaces* | 机器学习 / 序列建模 | COLM 2024 | [2312.00752](https://arxiv.org/abs/2312.00752) | [AGY](benchmark/results/decks/ml_mamba__agy__with_skill.pdf) · [Codex](benchmark/results/decks/ml_mamba__codex__with_skill.pdf) · [Claude](benchmark/results/decks/ml_mamba__claude__with_skill.pdf) | [AGY](benchmark/results/decks/ml_mamba__agy__no_skill.pdf) · [Codex](benchmark/results/decks/ml_mamba__codex__no_skill.pdf) · [Claude](benchmark/results/decks/ml_mamba__claude__no_skill.pdf) |
+| `cv_vggt` | *VGGT: Visual Geometry Grounded Transformer* | 三维计算机视觉 | CVPR 2025 Best Paper | [2503.11651](https://arxiv.org/abs/2503.11651) | [AGY](benchmark/results/decks/cv_vggt__agy__with_skill.pdf) · [Codex](benchmark/results/decks/cv_vggt__codex__with_skill.pdf) · [Claude](benchmark/results/decks/cv_vggt__claude__with_skill.pdf) | [AGY](benchmark/results/decks/cv_vggt__agy__no_skill.pdf) · [Codex](benchmark/results/decks/cv_vggt__codex__no_skill.pdf) · [Claude](benchmark/results/decks/cv_vggt__claude__no_skill.pdf) |
+| `rob_pi0` | *$\pi_0$: A Vision-Language-Action Flow Model for General Robot Control* | 具身智能 / 机器人控制 | RSS 2025 | [2410.24164](https://arxiv.org/abs/2410.24164) | [AGY](benchmark/results/decks/rob_pi0__agy__with_skill.pdf) · [Codex](benchmark/results/decks/rob_pi0__codex__with_skill.pdf) · [Claude](benchmark/results/decks/rob_pi0__claude__with_skill.pdf) | [AGY](benchmark/results/decks/rob_pi0__agy__no_skill.pdf) · [Codex](benchmark/results/decks/rob_pi0__codex__no_skill.pdf) · [Claude](benchmark/results/decks/rob_pi0__claude__no_skill.pdf) |
 
 全部 **24 份全页缩略图总览（含无 Skill 基线与带 Skill 实验组）** 可在 [`benchmark/results/contact_sheets/`](benchmark/results/contact_sheets/) 浏览，逐条指标数据见 [`benchmark/results/full_scoreboard.csv`](benchmark/results/full_scoreboard.csv)。
 

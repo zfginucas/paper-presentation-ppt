@@ -374,23 +374,22 @@ def build_visual_galleries():
 
 
 def copy_curated_outputs(merged):
-    """Copy all 12 with_skill PDFs + all 24 contact sheets into benchmark/results/ for public inspection."""
+    """Copy all 24 PDFs (12 no_skill + 12 with_skill) and all 24 contact sheets into benchmark/results/."""
     total_pdf_mb = 0.0
+    n_pdfs = 0
     for r in merged:
         pid, h, c = r["paper_id"], r["harness"], r["condition"]
         run_dir = os.path.join(BENCH_ROOT, "runs", pid, f"{h}__{c}")
-        # Copy all 24 contact sheets (compact ~300KB PNGs -> awesome for GitHub browsing!)
         src_sheet = os.path.join(run_dir, "_work", "contact_sheet.png")
         if os.path.exists(src_sheet):
             shutil.copy2(src_sheet, os.path.join(SHEET_DIR, f"{pid}__{h}__{c}.png"))
-        # Copy all 12 with_skill final PDFs so GitHub users can inspect every generated deck directly!
-        if c == "with_skill":
-            src_pdf = os.path.join(run_dir, "presentation.pdf")
-            if os.path.exists(src_pdf):
-                dst_pdf = os.path.join(DECK_DIR, f"{pid}__{h}__with_skill.pdf")
-                shutil.copy2(src_pdf, dst_pdf)
-                total_pdf_mb += os.path.getsize(dst_pdf) / (1024 * 1024)
-    print(f"Copied 12 with_skill PDFs ({total_pdf_mb:.2f} MB) -> {DECK_DIR}")
+        src_pdf = os.path.join(run_dir, "presentation.pdf")
+        if os.path.exists(src_pdf):
+            dst_pdf = os.path.join(DECK_DIR, f"{pid}__{h}__{c}.pdf")
+            shutil.copy2(src_pdf, dst_pdf)
+            total_pdf_mb += os.path.getsize(dst_pdf) / (1024 * 1024)
+            n_pdfs += 1
+    print(f"Copied {n_pdfs} PDFs ({total_pdf_mb:.2f} MB) -> {DECK_DIR}")
     print(f"Copied 24 contact sheets -> {SHEET_DIR}")
 
 
