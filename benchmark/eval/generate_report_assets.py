@@ -228,38 +228,21 @@ def render_pdf_page(pdf_path, page_idx_0, width_px=640):
     return im.resize((width_px, h), Image.LANCZOS)
 
 
-def build_visual_gallery():
-    """3-row x 2-col visual montage comparing Baseline vs +Skill across AGY, Codex, and Claude Code."""
-    samples = [
-        (
-            "AGY  |  VGGT (CVPR'25): P02 Author/Work Network",
-            os.path.join(BENCH_ROOT, "runs", "cv_vggt", "agy__no_skill", "presentation.pdf"), 1, "Without Skill (Text bio card, SimSun fallback)",
-            os.path.join(BENCH_ROOT, "runs", "cv_vggt", "agy__with_skill", "presentation.pdf"), 1, "With Skill (6 verified real portraits + work graph)",
-        ),
-        (
-            "Codex (Astra 6.3 max)  |  AlphaFlow (ICML'24): Mechanism Comparison",
-            os.path.join(BENCH_ROOT, "runs", "bio_alphaflow", "codex__no_skill", "presentation.pdf"), 4, "Without Skill (24p deck, no unified mechanism matrix)",
-            os.path.join(BENCH_ROOT, "runs", "bio_alphaflow", "codex__with_skill", "presentation.pdf"), 5, "With Skill (12p deck, native 4x4 Train-vs-Infer matrix)",
-        ),
-        (
-            "Claude Code (DeepSeek-Flash max)  |  Mamba (COLM'24): Downstream Fig Slide",
-            os.path.join(BENCH_ROOT, "runs", "ml_mamba", "claude__no_skill", "presentation.pdf"), 11, "Without Skill (20p timeout, verbose multi-box layout)",
-            os.path.join(BENCH_ROOT, "runs", "ml_mamba", "claude__with_skill", "presentation.pdf"), 7, "With Skill (13p 10/10, 1-Fig-1-Slide + bold lead-ins)",
-        ),
-    ]
-
-    fig, axes = plt.subplots(3, 2, figsize=(13.6, 11.4), dpi=240)
+def _save_pair_gallery(samples, suptitle, out_name):
+    fig, axes = plt.subplots(len(samples), 2, figsize=(13.8, 3.85 * len(samples)), dpi=220)
     fig.patch.set_facecolor("#F6F8FB")
+    if len(samples) == 1:
+        axes = np.array([axes])
 
     for ri, (row_title, p_no, idx_no, lbl_no, p_sk, idx_sk, lbl_sk) in enumerate(samples):
-        im_no = render_pdf_page(p_no, idx_no, width_px=760)
-        im_sk = render_pdf_page(p_sk, idx_sk, width_px=760)
+        im_no = render_pdf_page(p_no, idx_no, width_px=800)
+        im_sk = render_pdf_page(p_sk, idx_sk, width_px=800)
 
         ax0, ax1 = axes[ri, 0], axes[ri, 1]
         ax0.imshow(im_no)
-        ax0.set_title(f"{row_title}\n[Baseline] {lbl_no}", fontsize=9.2, fontweight="bold", color="#7F1D1D", pad=6)
+        ax0.set_title(f"{row_title}\n[无 Skill 基线 / Baseline] {lbl_no}", fontsize=9.0, fontweight="bold", color="#7F1D1D", pad=6)
         ax1.imshow(im_sk)
-        ax1.set_title(f"{row_title}\n[+ Skill] {lbl_sk}", fontsize=9.2, fontweight="bold", color="#0F5132", pad=6)
+        ax1.set_title(f"{row_title}\n[+ Skill] {lbl_sk}", fontsize=9.0, fontweight="bold", color="#0F5132", pad=6)
 
         for ax, ec in [(ax0, "#D97777"), (ax1, "#2A63B5")]:
             ax.set_xticks([])
@@ -268,11 +251,124 @@ def build_visual_gallery():
                 sp.set_edgecolor(ec)
                 sp.set_linewidth(2.0)
 
-    fig.suptitle("Qualitative Before vs. After Showcase Across All Three Harnesses",
-                 fontsize=13.5, fontweight="bold", color=NAVY, y=0.992)
-    plt.tight_layout(rect=[0, 0, 1, 0.972], h_pad=1.6, w_pad=0.8)
-    out = os.path.join(FIG_DIR, "fig3_visual_comparison_gallery.png")
-    plt.savefig(out, dpi=240, facecolor="#F6F8FB")
+    fig.suptitle(suptitle, fontsize=13.2, fontweight="bold", color=NAVY, y=0.992)
+    plt.tight_layout(rect=[0, 0, 1, 0.970], h_pad=1.55, w_pad=0.8)
+    out = os.path.join(FIG_DIR, out_name)
+    plt.savefig(out, dpi=220, facecolor="#F6F8FB")
+    plt.close()
+    print("Saved:", out)
+
+
+def build_visual_galleries():
+    """Generate 4 complementary visual galleries showcasing real PPT rendering differences."""
+    r = lambda pid, run: os.path.join(BENCH_ROOT, "runs", pid, run, "presentation.pdf")
+
+    # Gallery 1: P02 Author / Institution / Prior-Work Network
+    _save_pair_gallery(
+        [
+            (
+                "AGY  |  VGGT (CVPR'25) — P02 作者与代表作",
+                r("cv_vggt", "agy__no_skill"), 1, "纯文字履历卡片 + 未写 <a:ea> 宋体回退",
+                r("cv_vggt", "agy__with_skill"), 1, "6 位核验真人头像 + 牛津/Meta 师承与代表作关系网",
+            ),
+            (
+                "Codex (Astra 6.3 max)  |  AlphaFlow (ICML'24) — P02 作者与代表作",
+                r("bio_alphaflow", "codex__no_skill"), 1, "文字履历卡（全套膨胀至 24 页）",
+                r("bio_alphaflow", "codex__with_skill"), 1, "MIT Logo + 核验导师头像/BJ 徽章 + 原生矢量演进网",
+            ),
+            (
+                "Claude Code (DeepSeek-Flash max)  |  pi0 (RSS'25) — P02 作者与代表作",
+                r("rob_pi0", "claude__no_skill"), 3, "四格文字分工卡片（无视觉关系脉络）",
+                r("rob_pi0", "claude__with_skill"), 1, "Physical Intelligence 团队徽章谱系与前作汇聚图",
+            ),
+        ],
+        "渲染效果对比 1：P02 作者、机构与代表作关系网（文字履历卡 → 视觉谱系网）",
+        "fig3_gallery_author_network.png",
+    )
+
+    # Gallery 2: P04 Single-Page Training Flow & P06 4x4 Train-vs-Infer Mechanism Matrix
+    _save_pair_gallery(
+        [
+            (
+                "AGY  |  Mamba (COLM'24) — 核心训练流（多页拆散 → 单页端到端）",
+                r("ml_mamba", "agy__no_skill"), 5, "原理拆成 5 页之一，缺乏全局输入→输出→反传闭环",
+                r("ml_mamba", "agy__with_skill"), 3, "P04 单页端到端计算流（输入/S6/SRAM/损失/反传/推理）",
+            ),
+            (
+                "Codex (Astra 6.3 max)  |  AlphaFlow (ICML'24) — 方法机制对比",
+                r("bio_alphaflow", "codex__no_skill"), 4, "局部模块拆解，缺少同类方法横向训/推机制对比",
+                r("bio_alphaflow", "codex__with_skill"), 5, "P06 原生可编辑 4x4 机制矩阵（训 vs 推图解一目了然）",
+            ),
+            (
+                "Claude Code (DeepSeek-Flash max)  |  VGGT (CVPR'25) — 方法机制对比",
+                r("cv_vggt", "claude__no_skill"), 5, "6 页方法平铺，缺少跨范式机制对照（深浅色割裂）",
+                r("cv_vggt", "claude__with_skill"), 5, "P06 四类三维重建范式 4x4 训/推机制与边界矩阵",
+            ),
+        ],
+        "渲染效果对比 2：P04 单页端到端训练流 & P06 主流同类方法四行机制对比",
+        "fig4_gallery_training_and_mechanism.png",
+    )
+
+    # Gallery 3: Downstream Hero Panels + Bold-Leadin-Only Dual Narrative Box
+    _save_pair_gallery(
+        [
+            (
+                "AGY  |  pi0 (RSS'25) — 下游任务页排版",
+                r("rob_pi0", "agy__no_skill"), 9, "16 页偏长 + 重色深蓝卡片 + 0% <a:ea> 宋体回退",
+                r("rob_pi0", "agy__with_skill"), 6, "11 页精炼 + 1 Fig 1 页 + 仅小标题加粗双栏故事框",
+            ),
+            (
+                "Codex (Astra 6.3 max)  |  pi0 (RSS'25) — 下游任务页排版",
+                r("rob_pi0", "codex__no_skill"), 11, "19 页拆散单图，缺少结构化实验→结论对照框",
+                r("rob_pi0", "codex__with_skill"), 6, "12 页 10/10 满分 + 大主图 + 仅小标题加粗竖栏双区框",
+            ),
+            (
+                "Claude Code (DeepSeek-Flash max)  |  Mamba (COLM'24) — 下游任务页排版",
+                r("ml_mamba", "claude__no_skill"), 11, "20 页触发超时，下方三栏碎卡片且重点分散",
+                r("ml_mamba", "claude__with_skill"), 7, "13 页 10/10 满分 + 双栏分条实验→结论一一对应",
+            ),
+        ],
+        "渲染效果对比 3：下游主图 1 Fig = 1 页与仅小标题加粗双区叙事框",
+        "fig5_gallery_downstream_tasks.png",
+    )
+
+    # Gallery 4: Same Paper Across All 3 Harnesses (+Skill Horizontal Comparison)
+    fig, axes = plt.subplots(2, 3, figsize=(15.8, 8.4), dpi=220)
+    fig.patch.set_facecolor("#F6F8FB")
+    rows_spec = [
+        (
+            "VGGT · P02 作者与代表作",
+            [
+                ("AGY (+Skill) — 6 位核验真人头像 + Matplotlib 关系网", r("cv_vggt", "agy__with_skill"), 1, BLUE),
+                ("Codex Astra 6.3 max (+Skill) — 6 位核验真人头像 + 原生矢量网", r("cv_vggt", "codex__with_skill"), 1, TEAL),
+                ("Claude Code DeepSeek-Flash max (+Skill) — 规范字母徽章谱系网", r("cv_vggt", "claude__with_skill"), 1, PURPLE),
+            ],
+        ),
+        (
+            "pi0 · P06 4x4 机制对比",
+            [
+                ("AGY (+Skill) — 300 DPI 四列四行训/推图解矩阵", r("rob_pi0", "agy__with_skill"), 5, BLUE),
+                ("Codex Astra 6.3 max (+Skill) — 原生矢量四行机制矩阵", r("rob_pi0", "codex__with_skill"), 5, TEAL),
+                ("Claude Code DeepSeek-Flash max (+Skill) — 完整四行机制与边界矩阵", r("rob_pi0", "claude__with_skill"), 5, PURPLE),
+            ],
+        ),
+    ]
+    for ri, (row_lbl, cols_spec) in enumerate(rows_spec):
+        for ci, (col_title, pdf_p, pg_idx, ec) in enumerate(cols_spec):
+            ax = axes[ri, ci]
+            ax.imshow(render_pdf_page(pdf_p, pg_idx, width_px=720))
+            ax.set_title(f"{row_lbl}\n{col_title}", fontsize=8.4, fontweight="bold", color=NAVY, pad=7)
+            ax.set_xticks([])
+            ax.set_yticks([])
+            for sp in ax.spines.values():
+                sp.set_edgecolor(ec)
+                sp.set_linewidth(2.0)
+
+    fig.suptitle("同一 Skill 在三大 Harness 上的横向渲染风格对比（AGY vs Codex vs Claude Code）",
+                 fontsize=13.2, fontweight="bold", color=NAVY, y=0.985)
+    plt.tight_layout(rect=[0, 0, 1, 0.945], h_pad=2.4, w_pad=0.7)
+    out = os.path.join(FIG_DIR, "fig6_gallery_cross_harness_same_paper.png")
+    plt.savefig(out, dpi=220, facecolor="#F6F8FB")
     plt.close()
     print("Saved:", out)
 
@@ -303,7 +399,7 @@ def main():
     save_merged_tables(merged)
     plot_before_after(merged)
     plot_heatmap_24(merged)
-    build_visual_gallery()
+    build_visual_galleries()
     copy_curated_outputs(merged)
 
     # Print aggregate summary for README accuracy
